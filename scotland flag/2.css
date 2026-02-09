@@ -1,0 +1,22 @@
+#blue{
+    background-color: blue;
+    height: 200px;
+    width: 300px;
+    position: relative;
+    left: 550px;
+    top: 200px;
+}
+#y1{
+    background-color: yellow;
+    height: 200px;
+    width: 45px;
+    position:absolute;
+    left: 100px;    
+}
+#y2{
+    background-color: yellow;
+    height: 45px;
+    width: 300px;
+    position:absolute;
+    top: 85px;
+}

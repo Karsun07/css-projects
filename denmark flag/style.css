@@ -1,0 +1,37 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #eee;
+}
+
+/* Flag base */
+.flag {
+  width: 400px;
+  height: 250px;
+  background: #005eb8; /* Scotland blue */
+  position: relative;
+  overflow: hidden;
+}
+
+/* White diagonals */
+.cross {
+  position: absolute;
+  width: 140%;
+  height: 40px;
+  background: white;
+  top: 50%;
+  left: -20%;
+  transform-origin: center;
+}
+
+/* Diagonal from top-left to bottom-right */
+.cross1 {
+  transform: translateY(-50%) rotate(33deg);
+}
+
+/* Diagonal from bottom-left to top-right */
+.cross2 {
+  transform: translateY(-50%) rotate(-33deg);
+}

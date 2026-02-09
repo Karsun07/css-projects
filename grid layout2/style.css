@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 20px;
+    height: 800px;
+    width: 800px;
+}
+.box{
+    background-color: blue;
+}
+.one{
+    grid-row:1/4 ;
+
+}
+.two{
+    grid-column: 2/4;
+}
+
+.sixth{
+    grid-column: 4/5;
+ grid-row: 2/4;
+}
+
+
+

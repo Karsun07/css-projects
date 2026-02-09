@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+}
+.container{
+    display: grid;
+    grid-template-rows: 1fr 2fr 2fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+    height: 800px;
+    width: 800px;
+    gap: 20px;
+    padding: 10px;
+}
+.box{
+    background-color: blueviolet;
+    color: white;
+}
+.header{
+    grid-column-start: 1;
+    grid-column-end: 4;
+    /* or we can use grid-column:1/4 */  
+}
+.sidebar{
+    grid-row: 2/4;
+}
+.content1{
+    grid-column: 2/4;
+}
+.footer{
+    grid-column: 1/4;
+}
